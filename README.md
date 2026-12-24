@@ -1,7 +1,12 @@
 <div align="center">
 
-<a href="https://iabd.dev"><img src="assets/overworld-hero.svg?v=5" width="100%" alt="Hello, I'm abd. Spawned on a blank island with a terminal and too many domains. Crafting web apps, tools, and odd games. At dusk, we dig." /></a>
+<a href="https://iabd.dev"><img src="assets/garden-hero.svg" width="100%" alt="abd. Break it. Build it again. I build web apps, tools and odd little games. This is where I try things out, break most of them, and keep what grows." /></a>
 
-<a href="https://iabd.dev"><img src="assets/overworld-footer.svg?v=5" width="100%" alt="see you at spawn — iabd.dev" /></a>
+<a href="https://iabd.dev"><img src="assets/garden-link-iabd.svg" height="54" alt="iabd.dev" /></a>&nbsp;
+<a href="https://play.iabd.dev"><img src="assets/garden-link-games.svg" height="54" alt="Games" /></a>&nbsp;
+<a href="https://tools.iabd.dev"><img src="assets/garden-link-tools.svg" height="54" alt="Tools" /></a>&nbsp;
+<a href="https://byabd.com"><img src="assets/garden-link-finished.svg" height="54" alt="Finished things" /></a>
+
+<a href="https://iabd.dev"><img src="assets/garden-footer.svg" width="100%" alt="iabd, spelled in drifting coloured sand with flowers growing on the letters" /></a>
 
 </div>
